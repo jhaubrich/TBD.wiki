@@ -10,8 +10,6 @@ A system for how a character can discover and evolve skills based on the environ
 
 ## Abilities
 ![innate vs learned](i/char_prog_abilities.PNG)
-![](char_prog_abilities.PNG)
-https://github.com/jhaubrich/TBD/wiki/Character-Progression/char_prog_abilities.PNG
 ### Possible innate abilities
 - Punch
 - Kick
@@ -26,7 +24,7 @@ https://github.com/jhaubrich/TBD/wiki/Character-Progression/char_prog_abilities.
 - Breathing or blowing on something 
 
 ## Simple example of learning an ability
-[[char_prog_learning_abilities.PNG|Learning New Abilities]]
+![Learning New Abilities](char_prog_learning_abilities.PNG)
 
 1. Start with an innate ability of throwing
 2. The ability to conjure fire (magically) is learned by obtaining a scroll or book.
@@ -37,7 +35,7 @@ https://github.com/jhaubrich/TBD/wiki/Character-Progression/char_prog_abilities.
 
 
 ## Properties of fireball examined
-[[/i/char_prog_ability_dmg.png|Fireball Damage Calculation]]
+![Fireball Damage Calculation](i/char_prog_ability_dmg.PNG)
 
 1. Fire has the obvious ability to impart heat
 2. Material has the properties of: mass, flammable, throwable (not sure about this one), possibly more
