@@ -9,7 +9,7 @@ A system for how a character can discover and evolve skills based on the environ
 
 
 ## Abilities
-![innate vs learned](char_prog_abilities.PNG)
+![innate vs learned](i/char_prog_abilities.PNG)
 ![](char_prog_abilities.PNG)
 https://github.com/jhaubrich/TBD/wiki/Character-Progression/char_prog_abilities.PNG
 ### Possible innate abilities
