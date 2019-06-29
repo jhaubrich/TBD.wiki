@@ -25,7 +25,7 @@ A system for how a character can discover and evolve skills based on the environ
 
 ## Simple example of learning an ability
 
-<img src="i/char_prog_learning_abilities.PNG" align="right" height="100">
+<img src="i/char_prog_learning_abilities.PNG" align="" height="600">
 
 1. Start with an innate ability of throwing
 2. The ability to conjure fire (magically) is learned by obtaining a scroll or book.
@@ -36,7 +36,7 @@ A system for how a character can discover and evolve skills based on the environ
 
 
 ## Properties of fireball examined
-<img src="i/char_prog_ability_dmg.PNG" align="right" height="100">
+<img src="i/char_prog_ability_dmg.PNG" align="right" height="400">
 
 1. Fire has the obvious ability to impart heat
 2. Material has the properties of: mass, flammable, throwable (not sure about this one), possibly more
