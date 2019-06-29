@@ -1,5 +1,3 @@
-# Character Progression
-
 A system for how a character can discover and evolve skills based on the environment and creativity
 
 ## Considerations
