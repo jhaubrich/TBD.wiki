@@ -24,7 +24,8 @@ A system for how a character can discover and evolve skills based on the environ
 - Breathing or blowing on something 
 
 ## Simple example of learning an ability
-![Learning New Abilities](char_prog_learning_abilities.PNG)
+
+<img src="i/char_prog_learning_abilities.PNG" align="right" height="100">
 
 1. Start with an innate ability of throwing
 2. The ability to conjure fire (magically) is learned by obtaining a scroll or book.
