@@ -2,6 +2,7 @@
 
 This is to be a living document. It describes the motivation and design principles for an open source multiplayer video game.
 
+<img src="i/cub_play.jpg" height="200" align="right">
 Games are important. Really, really important. It's just hard to overstate how mindbogglingly important games are. Humans have been engaged in the creating and playing of games since the dawn of creation. Every animal small and large also engages in play of some kind. Some theorize that a lion cub's play prepares it for the hunt, sharpening it's skills so that it may fend for itself one day. However, a cub that is denied play doesn't become a less effective hunter, but rather an asocial adult. 
 
 Games are an essential part of socialization. Games do more than challenge our intellect. Through games we learn how to interact with our peers. Games teach us to be human. They are just too damned important to be owned wholly by for profit organizations.
