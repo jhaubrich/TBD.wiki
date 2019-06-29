@@ -9,7 +9,8 @@ A system for how a character can discover and evolve skills based on the environ
 
 
 ## Abilities
-[[/i/char_prog_abilities.png|innate vs learned]]
+![innate vs learned](/i/char_prog_abilities.png)
+
 
 ### Possible innate abilities
 - Punch
