@@ -48,8 +48,8 @@ An object hit with a fireball would gain the properties of heat, velocity, and d
 Based off of the properties of the object being hit by the fireball, heat may destroy be absorbed by, or enhance or do other things to the object
 
 
-Aspects governing learning abilities:
-1. Having base abilities to apply to objects (e.g. throwing, swinging, or other abilites that could be learned)
+## Aspects governing learning abilities:
+1. Having base abilities to apply to objects (e.g. throwing, swinging, or other abilities that could be learned)
 2. Knowing/learning sufficient properties about the items involved in the ability(s) (e.g. what can be done with the object and to it)
 3. Applying known abilities in the correct sequence
 4. Combining multiple abilities (e.g. throwing + object + fire conjuration, swinging + object + fire conjuration)
