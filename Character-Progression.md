@@ -7,20 +7,26 @@ A system for how a character can discover and evolve skills based on the environ
 4. How properties interact with objects (inherent, create, destroy, modify, absorb, etc)
 5. Objects having the ability to accept imparted properties (e.g. a rock accepting a velocity property from being thrown)
 
-## Possible innate abilities
+
+## Abilities
+[[/i/char_prog_abilities.png|innate vs learned]]
+
+### Possible innate abilities
 - Punch
 - Kick
 - Throw
 - Blow (spit, breath, etc)
 - Swing (like swinging a club)
 
-## Some learned abilities
+### Some learned abilities
 - Combinations of melee attacks (hones melee attacks):
 - Melee combined with objects or magic effects
 - Throwing combined with something (this could also hone the throwing skill):
 - Breathing or blowing on something 
 
 ## Simple example of learning an ability
+[[/i/char_prog_learning_abilities.png|Learning New Abilities]]
+
 1. Start with an innate ability of throwing
 2. The ability to conjure fire (magically) is learned by obtaining a scroll or book.
 3. You obtain some flammable, moldable, throwable material.
@@ -30,6 +36,8 @@ A system for how a character can discover and evolve skills based on the environ
 
 
 ## Properties of fireball examined
+[[/i/char_prog_ability_dmg.png|Fireball Damage Calculation]]
+
 1. Fire has the obvious ability to impart heat
 2. Material has the properties of: mass, flammable, throwable (not sure about this one), possibly more
 3. Throwing has the property of imparting the velocity property to the item being thrown
