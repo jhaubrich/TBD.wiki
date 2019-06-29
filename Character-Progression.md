@@ -36,7 +36,7 @@ A system for how a character can discover and evolve skills based on the environ
 
 
 ## Properties of fireball examined
-![Fireball Damage Calculation](i/char_prog_ability_dmg.PNG)
+<img src="i/char_prog_ability_dmg.PNG" align="right" height="100">
 
 1. Fire has the obvious ability to impart heat
 2. Material has the properties of: mass, flammable, throwable (not sure about this one), possibly more
