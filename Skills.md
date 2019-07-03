@@ -25,3 +25,6 @@ I love the entertainer system from Star Wars Galaxies. Players would train in mu
 - A sort of complex scavenger hunt
 
 This has probably never been done well in a game, and for good reason.
+
+## Ancient Language
+- find books, tablets, scrolls to learn the ancient language of a dead civilization. This may help you on your adventures.
